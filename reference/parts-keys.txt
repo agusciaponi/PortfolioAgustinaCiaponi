@@ -1,0 +1,1 @@
+monitor.userData.parts = {body, screenMesh, led, buttons, stand, cable};
